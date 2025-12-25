@@ -61,6 +61,118 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (parentDropdown) parentDropdown.querySelector('.nav-link').classList.add('active');
             }
         });
+
+        // Initialize mobile menu after header injection
+        setTimeout(() => {
+            initMobileMenu();
+        }, 200);
+    }
+
+    // Also try to initialize if header already exists
+    if (document.querySelector('header.main-header')) {
+        setTimeout(() => {
+            initMobileMenu();
+        }, 100);
+    }
+
+    function initMobileMenu() {
+        // Mobile Menu Toggle
+        const mobileBtn = document.querySelector('.mobile-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        const header = document.querySelector('.main-header');
+        const body = document.body;
+
+        if (!mobileBtn || !navMenu) {
+            // Retry after a short delay if elements not found
+            setTimeout(() => {
+                const retryBtn = document.querySelector('.mobile-toggle');
+                const retryMenu = document.querySelector('.nav-menu');
+                if (retryBtn && retryMenu) {
+                    initMobileMenu();
+                }
+            }, 300);
+            return;
+        }
+
+        // Remove existing listeners to prevent duplicates
+        const newMobileBtn = mobileBtn.cloneNode(true);
+        mobileBtn.parentNode.replaceChild(newMobileBtn, mobileBtn);
+
+        const newNavMenu = navMenu;
+
+        newMobileBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            
+            newNavMenu.classList.toggle('active');
+            newMobileBtn.classList.toggle('active');
+            
+            // Change icon
+            const icon = newMobileBtn.querySelector('i');
+            if (icon) {
+                if (newNavMenu.classList.contains('active')) {
+                    icon.className = 'fas fa-times';
+                } else {
+                    icon.className = 'fas fa-bars';
+                }
+            }
+            
+            // Prevent body scroll when menu is open
+            if (newNavMenu.classList.contains('active')) {
+                body.style.overflow = 'hidden';
+            } else {
+                body.style.overflow = '';
+            }
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function(e) {
+            if (newNavMenu.classList.contains('active') && 
+                !newNavMenu.contains(e.target) && 
+                !newMobileBtn.contains(e.target)) {
+                newNavMenu.classList.remove('active');
+                newMobileBtn.classList.remove('active');
+                body.style.overflow = '';
+                
+                const icon = newMobileBtn.querySelector('i');
+                if (icon) {
+                    icon.className = 'fas fa-bars';
+                }
+            }
+        });
+
+        // Close menu when clicking on a link
+        const navLinks = newNavMenu.querySelectorAll('.nav-link, .dropdown-item');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                newNavMenu.classList.remove('active');
+                newMobileBtn.classList.remove('active');
+                body.style.overflow = '';
+                
+                const icon = newMobileBtn.querySelector('i');
+                if (icon) {
+                    icon.className = 'fas fa-bars';
+                }
+            });
+        });
+
+        // Handle window resize
+        let resizeTimer;
+        window.addEventListener('resize', function() {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(function() {
+                if (window.innerWidth > 768) {
+                    newNavMenu.classList.remove('active');
+                    newMobileBtn.classList.remove('active');
+                    body.style.overflow = '';
+                    
+                    const icon = newMobileBtn.querySelector('i');
+                    if (icon) {
+                        icon.className = 'fas fa-bars';
+                    }
+                }
+            }, 250);
+        });
     }
 
     // --- 0.2 Mega Footer Injection ---
@@ -183,57 +295,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     // --- 2. Logic for Components ---
-
-    // Mobile Menu Toggle
-    const mobileBtn = document.querySelector('.mobile-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-    const header = document.querySelector('.main-header');
-    const body = document.body;
-
-    if (mobileBtn && navMenu) {
-        mobileBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            navMenu.classList.toggle('active');
-            mobileBtn.classList.toggle('active');
-            
-            // Prevent body scroll when menu is open
-            if (navMenu.classList.contains('active')) {
-                body.style.overflow = 'hidden';
-            } else {
-                body.style.overflow = '';
-            }
-        });
-
-        // Close menu when clicking outside
-        document.addEventListener('click', (e) => {
-            if (navMenu.classList.contains('active') && 
-                !navMenu.contains(e.target) && 
-                !mobileBtn.contains(e.target)) {
-                navMenu.classList.remove('active');
-                mobileBtn.classList.remove('active');
-                body.style.overflow = '';
-            }
-        });
-
-        // Close menu when clicking on a link
-        const navLinks = navMenu.querySelectorAll('.nav-link, .dropdown-item');
-        navLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                navMenu.classList.remove('active');
-                mobileBtn.classList.remove('active');
-                body.style.overflow = '';
-            });
-        });
-
-        // Handle window resize
-        window.addEventListener('resize', () => {
-            if (window.innerWidth > 768) {
-                navMenu.classList.remove('active');
-                mobileBtn.classList.remove('active');
-                body.style.overflow = '';
-            }
-        });
-    }
 
     // Header Scroll Effect
     window.addEventListener('scroll', () => {
