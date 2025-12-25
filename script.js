@@ -188,26 +188,49 @@ document.addEventListener('DOMContentLoaded', () => {
     const mobileBtn = document.querySelector('.mobile-toggle');
     const navMenu = document.querySelector('.nav-menu');
     const header = document.querySelector('.main-header');
+    const body = document.body;
 
-    if (mobileBtn) {
-        mobileBtn.addEventListener('click', () => {
+    if (mobileBtn && navMenu) {
+        mobileBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
             navMenu.classList.toggle('active');
+            mobileBtn.classList.toggle('active');
+            
+            // Prevent body scroll when menu is open
             if (navMenu.classList.contains('active')) {
-                Object.assign(navMenu.style, {
-                    display: 'flex',
-                    flexDirection: 'column',
-                    position: 'absolute',
-                    top: '100%',
-                    left: '0',
-                    width: '100%',
-                    background: '#1e293b',
-                    padding: '2rem',
-                    borderBottom: '1px solid rgba(255,255,255,0.1)',
-                    boxShadow: '0 10px 20px rgba(0,0,0,0.5)',
-                    zIndex: '1000'
-                });
+                body.style.overflow = 'hidden';
             } else {
-                navMenu.style.display = '';
+                body.style.overflow = '';
+            }
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (navMenu.classList.contains('active') && 
+                !navMenu.contains(e.target) && 
+                !mobileBtn.contains(e.target)) {
+                navMenu.classList.remove('active');
+                mobileBtn.classList.remove('active');
+                body.style.overflow = '';
+            }
+        });
+
+        // Close menu when clicking on a link
+        const navLinks = navMenu.querySelectorAll('.nav-link, .dropdown-item');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileBtn.classList.remove('active');
+                body.style.overflow = '';
+            });
+        });
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                navMenu.classList.remove('active');
+                mobileBtn.classList.remove('active');
+                body.style.overflow = '';
             }
         });
     }

@@ -77,6 +77,13 @@ ul {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: relative;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
 }
 
 .logo {
@@ -304,9 +311,26 @@ ul {
     display: none;
     font-size: 1.5rem;
     color: white;
-    background: none;
-    border: none;
+    background: rgba(139, 92, 246, 0.2);
+    border: 1px solid rgba(139, 92, 246, 0.5);
+    border-radius: 8px;
+    padding: 0.5rem 0.75rem;
     cursor: pointer;
+    transition: all 0.3s;
+    z-index: 1001;
+}
+
+.mobile-toggle:hover {
+    background: rgba(139, 92, 246, 0.3);
+    transform: scale(1.05);
+}
+
+.mobile-toggle.active {
+    background: var(--primary);
+}
+
+.mobile-toggle.active i::before {
+    content: "\f00d"; /* fa-times */
 }
 
 /* Hero Section */
@@ -755,6 +779,66 @@ ul {
     -webkit-text-fill-color: transparent;
 }
 
+/* Mobile Menu Styles */
+.nav-menu.active {
+    display: flex !important;
+    flex-direction: column;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: rgba(15, 23, 42, 0.98);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    max-height: calc(100vh - 70px);
+    overflow-y: auto;
+    gap: 0;
+}
+
+.nav-menu.active .nav-item {
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 1rem 0;
+}
+
+.nav-menu.active .nav-link {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.nav-menu.active .nav-link:hover {
+    background: rgba(139, 92, 246, 0.2);
+    color: var(--primary);
+    padding-left: 1.5rem;
+}
+
+.nav-menu.active .dropdown-menu {
+    position: static;
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    box-shadow: none;
+    background: rgba(30, 41, 59, 0.5);
+    margin-top: 0.5rem;
+    margin-left: 1rem;
+    border: none;
+    border-left: 2px solid var(--primary);
+    border-radius: 0;
+    padding: 0.5rem 0;
+}
+
+.nav-menu.active .dropdown-item {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
     .grid-3 {
@@ -764,12 +848,19 @@ ul {
     .hero h1 {
         font-size: 3rem;
     }
+
+    .container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
 }
 
 @media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+    }
 
-    .nav-menu,
-    .header-actions {
+    .header-actions .btn:not(.mobile-toggle) {
         display: none;
     }
 
@@ -777,21 +868,69 @@ ul {
         display: block;
     }
 
+    .main-header {
+        position: sticky;
+        top: 0;
+        z-index: 999;
+    }
+
     .hero {
-        padding: 6rem 0 4rem;
+        padding: 5rem 0 3rem;
+        min-height: auto;
+    }
+
+    .hero-content {
+        padding: 0 1rem;
     }
 
     .hero h1 {
-        font-size: 2.5rem;
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .hero h1 br {
+        display: none;
+    }
+
+    .hero .lead {
+        font-size: 0.95rem;
+        padding: 0 0.5rem;
+    }
+
+    .hero-badge {
+        font-size: 0.75rem;
+        padding: 0.4rem 0.8rem;
     }
 
     .hero-stats {
         flex-direction: column;
         gap: 1rem;
+        margin-top: 2rem;
+    }
+
+    .stat-box {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .btn-lg {
+        padding: 0.875rem 1.5rem !important;
+        font-size: 1rem !important;
+    }
+
+    .btn-lg + .btn-lg {
+        margin-left: 0 !important;
+        margin-top: 1rem;
+        width: 100%;
     }
 
     .grid-3 {
         grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .grid-3[style*="grid-template-columns: repeat(4"] {
+        grid-template-columns: repeat(2, 1fr) !important;
     }
 
     .footer-grid {
@@ -801,15 +940,139 @@ ul {
 
     .card-actions {
         grid-template-columns: 1fr;
+        gap: 0.75rem;
     }
-}
 
+    .card {
+        padding: 1.5rem;
+    }
+
+    .section {
+        padding: 3rem 0;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .comparison-table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .comparison-table {
+        min-width: 600px;
+        font-size: 0.85rem;
+    }
+
+    .ticker {
+        font-size: 0.8rem;
+    }
+
+    .ticker-item {
+        padding: 0.5rem 1rem;
+    }
+
+    .logo {
+        font-size: 1.1rem;
+    }
+
+    .logo img {
+        height: 28px;
+    }
+
+    .nav-container {
+        padding: 1rem 1.5rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
     }
 }
 
 @media (max-width: 480px) {
     .hero h1 {
-        font-size: 2rem;
+        font-size: 1.75rem;
+    }
+
+    .hero .lead {
+        font-size: 0.9rem;
+    }
+
+    .hero-badge {
+        font-size: 0.7rem;
+        padding: 0.35rem 0.7rem;
+    }
+
+    .btn {
+        padding: 0.75rem 1.25rem;
+        font-size: 0.9rem;
+    }
+
+    .btn-lg {
+        padding: 0.8rem 1.25rem !important;
+        font-size: 0.95rem !important;
+    }
+
+    .card {
+        padding: 1.25rem;
+    }
+
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .nav-container {
+        padding: 0.875rem 1rem;
+    }
+
+    .logo {
+        font-size: 1rem;
+    }
+
+    .logo img {
+        height: 24px;
+    }
+
+    .mobile-toggle {
+        padding: 0.4rem 0.6rem;
+        font-size: 1.25rem;
+    }
+
+    .grid-3[style*="grid-template-columns: repeat(4"] {
+        grid-template-columns: 1fr !important;
+    }
+
+    .section {
+        padding: 2rem 0;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .bonus-box {
+        padding: 1rem;
+    }
+
+    .ticker-item {
+        font-size: 0.75rem;
+        padding: 0.4rem 0.8rem;
     }
 }
 
