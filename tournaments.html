@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tournaments | PlaySafe Slots</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">PlaySafe<span>Slots PT</span></a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="tournaments.html" class="nav-link active">Tournaments</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container" style="max-width: 1200px;">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h1 style="margin-bottom: 1rem;">Tournaments & Competitions</h1>
+                <p class="lead" style="color: var(--text-muted); max-width: 700px; margin: 0 auto;">
+                    Compete against thousands of players and win massive coin prizes. Join weekly tournaments, daily challenges, 
+                    and special events!
+                </p>
+            </div>
+
+            <!-- Featured Tournament -->
+            <div style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.2) 0%, rgba(15, 23, 42, 0.9) 100%); padding: 3rem; border-radius: 16px; margin-bottom: 4rem; border: 2px solid var(--primary);">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+                    <div style="flex: 1; min-width: 300px;">
+                        <span style="background: var(--primary); color: white; padding: 0.5rem 1.5rem; border-radius: 20px; font-size: 0.9rem; font-weight: 600; display: inline-block; margin-bottom: 1rem;">
+                            <i class="fas fa-fire"></i> FEATURED TOURNAMENT
+                        </span>
+                        <h2 style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--secondary);">Weekend Mega Challenge</h2>
+                        <div style="font-size: 1.5rem; font-weight: 700; color: var(--accent); margin-bottom: 1.5rem;">
+                            Prize Pool: <span style="font-size: 2rem;">1,000,000 Coins</span>
+                        </div>
+                        <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 1.5rem; font-size: 1.05rem;">
+                            The biggest tournament of the month! Compete on selected slot games and climb the leaderboard. 
+                            Top 100 players win prizes, with the champion taking home 250,000 coins.
+                        </p>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin-bottom: 1.5rem;">
+                            <div>
+                                <div style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.25rem;">Ends In:</div>
+                                <div style="font-size: 2rem; font-weight: 900; color: var(--primary);" id="countdown">12h 45m 20s</div>
+                            </div>
+                            <div style="margin-left: auto;">
+                                <div style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.25rem;">Participants:</div>
+                                <div style="font-size: 1.5rem; font-weight: 700; color: var(--secondary);">5,432</div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" style="padding: 1rem 3rem; font-size: 1.2rem; font-weight: 600;">
+                            <i class="fas fa-trophy"></i> Join Tournament <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <div style="width: 300px; height: 300px; background: rgba(139, 92, 246, 0.2); border-radius: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                        <i class="fas fa-trophy fa-6x" style="color: var(--secondary);"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Active Tournaments -->
+            <h2 style="font-size: 1.8rem; margin-bottom: 2rem; color: var(--primary);">
+                <i class="fas fa-play-circle"></i> Active Tournaments
+            </h2>
+            <div class="grid-3" style="gap: 2rem; margin-bottom: 4rem;">
+                <div class="card" style="border: 1px solid var(--glass-border);">
+                    <div class="card-body" style="padding: 2rem;">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                            <h3 style="margin: 0; font-size: 1.4rem;">Daily Spin Challenge</h3>
+                            <span style="background: #10b981; color: white; padding: 0.3rem 0.8rem; border-radius: 12px; font-size: 0.75rem; font-weight: 600;">LIVE</span>
+                        </div>
+                        <div style="font-size: 1.5rem; font-weight: 700; color: var(--secondary); margin-bottom: 1rem;">
+                            50,000 Coins
+                        </div>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6;">
+                            Daily tournament with quick rounds. Perfect for players who want frequent competition.
+                        </p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; padding: 1rem; background: rgba(0,0,0,0.2); border-radius: 8px;">
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">Time Left:</span>
+                            <span style="font-weight: 700; color: var(--accent);">8h 23m</span>
+                        </div>
+                        <button class="btn btn-primary btn-block"><i class="fas fa-sign-in-alt"></i> Join Now</button>
+                    </div>
+                </div>
+
+                <div class="card" style="border: 1px solid var(--glass-border);">
+                    <div class="card-body" style="padding: 2rem;">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                            <h3 style="margin: 0; font-size: 1.4rem;">High Roller Showdown</h3>
+                            <span style="background: #10b981; color: white; padding: 0.3rem 0.8rem; border-radius: 12px; font-size: 0.75rem; font-weight: 600;">LIVE</span>
+                        </div>
+                        <div style="font-size: 1.5rem; font-weight: 700; color: var(--secondary); margin-bottom: 1rem;">
+                            300,000 Coins
+                        </div>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6;">
+                            For experienced players. Higher stakes, bigger rewards. VIP members get bonus entries.
+                        </p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; padding: 1rem; background: rgba(0,0,0,0.2); border-radius: 8px;">
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">Time Left:</span>
+                            <span style="font-weight: 700; color: var(--accent);">2d 14h</span>
+                        </div>
+                        <button class="btn btn-primary btn-block"><i class="fas fa-sign-in-alt"></i> Join Now</button>
+                    </div>
+                </div>
+
+                <div class="card" style="border: 1px solid var(--glass-border);">
+                    <div class="card-body" style="padding: 2rem;">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                            <h3 style="margin: 0; font-size: 1.4rem;">New Player Battle</h3>
+                            <span style="background: #10b981; color: white; padding: 0.3rem 0.8rem; border-radius: 12px; font-size: 0.75rem; font-weight: 600;">LIVE</span>
+                        </div>
+                        <div style="font-size: 1.5rem; font-weight: 700; color: var(--secondary); margin-bottom: 1rem;">
+                            75,000 Coins
+                        </div>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6;">
+                            Exclusive tournament for players who joined in the last 30 days. Level the playing field!
+                        </p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; padding: 1rem; background: rgba(0,0,0,0.2); border-radius: 8px;">
+                            <span style="color: var(--text-muted); font-size: 0.9rem;">Time Left:</span>
+                            <span style="font-weight: 700; color: var(--accent);">1d 5h</span>
+                        </div>
+                        <button class="btn btn-primary btn-block"><i class="fas fa-sign-in-alt"></i> Join Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upcoming Tournaments -->
+            <h2 style="font-size: 1.8rem; margin-bottom: 2rem; color: var(--secondary);">
+                <i class="fas fa-calendar-alt"></i> Upcoming Tournaments
+            </h2>
+            <div class="grid-3" style="gap: 2rem; margin-bottom: 4rem;">
+                <div class="card" style="border: 1px solid var(--glass-border);">
+                    <div class="card-body" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem; font-size: 1.3rem;">Monday Madness</h3>
+                        <div style="font-size: 1.3rem; font-weight: 700; color: var(--secondary); margin-bottom: 1rem;">
+                            500,000 Coins
+                        </div>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6;">
+                            Start your week with a bang! Monday's biggest tournament with massive prizes.
+                        </p>
+                        <div style="margin-bottom: 1rem; padding: 1rem; background: rgba(0,0,0,0.2); border-radius: 8px;">
+                            <div style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.25rem;">Starts:</div>
+                            <div style="font-weight: 700; color: var(--accent);">Monday, 9:00 AM</div>
+                        </div>
+                        <button class="btn btn-secondary btn-block"><i class="fas fa-bell"></i> Set Reminder</button>
+                    </div>
+                </div>
+
+                <div class="card" style="border: 1px solid var(--glass-border);">
+                    <div class="card-body" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem; font-size: 1.3rem;">Slot Racer</h3>
+                        <div style="font-size: 1.3rem; font-weight: 700; color: var(--secondary); margin-bottom: 1rem;">
+                            250,000 Coins
+                        </div>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6;">
+                            Fast-paced tournament with quick rounds. Perfect for players who love action!
+                        </p>
+                        <div style="margin-bottom: 1rem; padding: 1rem; background: rgba(0,0,0,0.2); border-radius: 8px;">
+                            <div style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.25rem;">Starts:</div>
+                            <div style="font-weight: 700; color: var(--accent);">Wednesday, 2:00 PM</div>
+                        </div>
+                        <button class="btn btn-secondary btn-block"><i class="fas fa-bell"></i> Set Reminder</button>
+                    </div>
+                </div>
+
+                <div class="card" style="border: 1px solid var(--glass-border);">
+                    <div class="card-body" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem; font-size: 1.3rem;">Jackpot Hunters</h3>
+                        <div style="font-size: 1.3rem; font-weight: 700; color: var(--secondary); margin-bottom: 1rem;">
+                            750,000 Coins
+                        </div>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6;">
+                            Exclusive tournament for jackpot slot games. Only progressive slots allowed!
+                        </p>
+                        <div style="margin-bottom: 1rem; padding: 1rem; background: rgba(0,0,0,0.2); border-radius: 8px;">
+                            <div style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.25rem;">Starts:</div>
+                            <div style="font-weight: 700; color: var(--accent);">Friday, 6:00 PM</div>
+                        </div>
+                        <button class="btn btn-secondary btn-block"><i class="fas fa-bell"></i> Set Reminder</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tournament Rules -->
+            <div style="background: var(--bg-card); padding: 3rem; border-radius: 16px; border: 1px solid var(--glass-border);">
+                <h2 style="text-align: center; margin-bottom: 2rem; font-size: 1.8rem;">
+                    <i class="fas fa-info-circle"></i> How Tournaments Work
+                </h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div>
+                        <i class="fas fa-play-circle fa-2x" style="color: var(--primary); margin-bottom: 1rem;"></i>
+                        <h4 style="margin-bottom: 0.5rem;">Join & Play</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">
+                            Join any active tournament and play the selected games. Your scores are automatically tracked.
+                        </p>
+                    </div>
+                    <div>
+                        <i class="fas fa-trophy fa-2x" style="color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <h4 style="margin-bottom: 0.5rem;">Climb Leaderboard</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">
+                            Win big and climb the leaderboard. Higher scores mean better rankings and bigger prizes.
+                        </p>
+                    </div>
+                    <div>
+                        <i class="fas fa-coins fa-2x" style="color: var(--accent); margin-bottom: 1rem;"></i>
+                        <h4 style="margin-bottom: 0.5rem;">Win Prizes</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">
+                            Top players win coin prizes automatically credited to their accounts when tournaments end.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container" style="text-align: center;">© 2025 PlaySafe Slots Portugal</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

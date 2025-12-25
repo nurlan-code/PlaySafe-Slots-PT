@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Casino Games | PlaySafe Slots</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="main-header"></header> <!-- Injected -->
+
+    <!-- Games Hero -->
+    <div class="hero" style="min-height: 40vh; padding: 4rem 0;">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Game Library</h1>
+            <p class="lead">Explore over 1,000 free-to-play slot games from top providers.</p>
+
+            <!-- Game Filters -->
+            <div class="filters"
+                style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+                <button class="btn btn-primary"><i class="fas fa-th"></i> All Games</button>
+                <button class="btn btn-outline"><i class="fas fa-sparkles"></i> New Releases</button>
+                <button class="btn btn-outline"><i class="fas fa-fire"></i> Popular</button>
+                <button class="btn btn-outline"><i class="fas fa-trophy"></i> Jackpot</button>
+                <button class="btn btn-outline"><i class="fas fa-dice"></i> Classic</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Games Grid -->
+    <section class="section">
+        <div class="container">
+            <!-- Search and Sort Bar -->
+            <div style="background: var(--bg-card); padding: 1.5rem; border-radius: 12px; margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; justify-content: space-between;">
+                <div style="flex: 1; min-width: 250px;">
+                    <input type="text" placeholder="Search games..." style="width: 100%; padding: 0.8rem 1rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(0,0,0,0.3); color: white; font-size: 1rem;">
+                </div>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <select style="padding: 0.8rem 1rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(0,0,0,0.3); color: white;">
+                        <option>All Providers</option>
+                        <option>NetEnt</option>
+                        <option>Pragmatic Play</option>
+                        <option>Play'n GO</option>
+                        <option>Microgaming</option>
+                    </select>
+                    <select style="padding: 0.8rem 1rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(0,0,0,0.3); color: white;">
+                        <option>Sort By: Popular</option>
+                        <option>Newest First</option>
+                        <option>Highest RTP</option>
+                        <option>A-Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid-3" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem;">
+
+                <!-- Game 1 -->
+                <div class="card game-card">
+                    <div class="card-badge">HOT</div>
+                    <div class="card-img">
+                        <img src="slot_game_1.png" alt="Pharaoh's Gold" onerror="this.src='hero_bg_casino.png'">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Pharaoh's Gold</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 96.5%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Ancient Egypt • High Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.8</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">NetEnt</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 2 -->
+                <div class="card game-card">
+                    <div class="card-badge" style="background:#10b981;">NEW</div>
+                    <div class="card-img">
+                        <img src="slot_game_2.png" alt="Cosmic Gems" onerror="this.src='hero_bg_casino.png'">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Cosmic Gems</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 97.2%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Space • Low Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.9</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">Pragmatic Play</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 3 -->
+                <div class="card game-card">
+                    <div class="card-img">
+                        <img src="slot_game_3.png" alt="Super Fruits 777" onerror="this.src='hero_bg_casino.png'">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Super Fruits 777</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 95.8%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Classic • Medium Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.7</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">Play'n GO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 4 -->
+                <div class="card game-card">
+                    <div class="card-img">
+                        <img src="hero_bg_casino.png" alt="Zeus Thunder">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Zeus Thunder</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 96.1%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Mythology • High Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.8</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">NetEnt</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 5 -->
+                <div class="card game-card">
+                    <div class="card-img">
+                        <img src="hero_bg_casino.png" alt="Wild Safari">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Wild Safari</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 94.9%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Adventure • Medium Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.6</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">Microgaming</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 6 -->
+                <div class="card game-card">
+                    <div class="card-badge" style="background:#f59e0b;">JACKPOT</div>
+                    <div class="card-img">
+                        <img src="hero_bg_casino.png" alt="Jungle Millions">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Jungle Millions</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 92.5%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Progressive • Very High Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.9</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">Pragmatic Play</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 7 -->
+                <div class="card game-card">
+                    <div class="card-badge" style="background:#8b5cf6;">POPULAR</div>
+                    <div class="card-img">
+                        <img src="hero_bg_casino.png" alt="Starburst">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Starburst</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 96.1%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Classic • Low Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.9</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">NetEnt</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 8 -->
+                <div class="card game-card">
+                    <div class="card-img">
+                        <img src="hero_bg_casino.png" alt="Book of Dead">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Book of Dead</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 96.2%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Adventure • High Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.8</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">Play'n GO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 9 -->
+                <div class="card game-card">
+                    <div class="card-badge" style="background:#10b981;">NEW</div>
+                    <div class="card-img">
+                        <img src="hero_bg_casino.png" alt="Sweet Bonanza">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Sweet Bonanza</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 96.5%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Fruit • High Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.9</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">Pragmatic Play</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 10 -->
+                <div class="card game-card">
+                    <div class="card-img">
+                        <img src="hero_bg_casino.png" alt="Gonzo's Quest">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Gonzo's Quest</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 95.9%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Adventure • Medium Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.8</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">NetEnt</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 11 -->
+                <div class="card game-card">
+                    <div class="card-badge" style="background:#ef4444;">TRENDING</div>
+                    <div class="card-img">
+                        <img src="hero_bg_casino.png" alt="Mega Fortune">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Mega Fortune</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 96.4%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Luxury • Progressive</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.7</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">NetEnt</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 12 -->
+                <div class="card game-card">
+                    <div class="card-img">
+                        <img src="hero_bg_casino.png" alt="Fire Joker">
+                        <div class="game-overlay">
+                            <button class="btn btn-primary btn-sm"><i class="fas fa-play"></i> Play Demo</button>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 1rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3 style="font-size: 1.1rem; margin:0;">Fire Joker</h3>
+                            <span style="font-size: 0.8rem; color: var(--secondary);">RTP 96.1%</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">Classic • Medium Volatility</p>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem;">
+                            <span style="color: var(--text-muted);"><i class="fas fa-star" style="color: var(--secondary);"></i> 4.6</span>
+                            <span style="color: var(--text-muted);">•</span>
+                            <span style="color: var(--text-muted);">Play'n GO</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <button class="btn btn-outline" style="padding: 1rem 3rem; font-size: 1.1rem;">
+                    <i class="fas fa-sync-alt"></i> Load More Games (10,000+ Available)
+                </button>
+            </div>
+
+            <!-- Game Stats Section -->
+            <div style="background: var(--bg-card); padding: 2rem; border-radius: 12px; margin-top: 4rem; text-align: center;">
+                <h3 style="margin-bottom: 2rem;">Game Library Statistics</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+                    <div>
+                        <div style="font-size: 2.5rem; font-weight: 900; color: var(--primary); margin-bottom: 0.5rem;">10,000+</div>
+                        <div style="color: var(--text-muted);">Total Games</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 2.5rem; font-weight: 900; color: var(--secondary); margin-bottom: 0.5rem;">50+</div>
+                        <div style="color: var(--text-muted);">Game Providers</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 2.5rem; font-weight: 900; color: var(--accent); margin-bottom: 0.5rem;">15+</div>
+                        <div style="color: var(--text-muted);">Game Categories</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 2.5rem; font-weight: 900; color: #10b981; margin-bottom: 0.5rem;">Weekly</div>
+                        <div style="color: var(--text-muted);">New Releases</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer"></footer> <!-- Injected -->
+    <script src="script.js"></script>
+    <style>
+        .game-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .card:hover .game-overlay {
+            opacity: 1;
+        }
+    </style>
+</body>
+
+</html>
